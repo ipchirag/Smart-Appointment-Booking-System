@@ -1,21 +1,21 @@
 <template>
-  <div class="min-h-screen bg-gray-50">
+  <div style="min-height: 100vh; background-color: #f9fafb;">
     <!-- Navigation -->
-    <nav class="bg-white shadow-sm">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex justify-between h-16">
-          <div class="flex items-center">
-            <h1 class="text-2xl font-bold text-gray-900">My Appointments</h1>
+    <nav style="background-color: #ffffff; box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);">
+      <div style="max-width: 80rem; margin-left: auto; margin-right: auto; padding-left: 1rem; padding-right: 1rem; @media (min-width: 640px) { padding-left: 1.5rem; padding-right: 1.5rem; } @media (min-width: 1024px) { padding-left: 2rem; padding-right: 2rem; };">
+        <div style="display: flex; justify-content: space-between; height: 4rem;">
+          <div style="display: flex; align-items: center;">
+            <h1 style="font-size: 1.5rem; line-height: 2rem; font-weight: 700; color: #1f2937;">My Appointments</h1>
           </div>
-          <div class="flex items-center space-x-4">
-            <button class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-md text-sm font-medium">
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <button style="background-color: #2563eb; color: #ffffff; padding-left: 1rem; padding-right: 1rem; padding-top: 0.5rem; padding-bottom: 0.5rem; border-radius: 0.375rem; font-size: 0.875rem; line-height: 1.25rem; font-weight: 500;">
               Book New Appointment
             </button>
-            <span class="text-gray-700">Welcome, Customer</span>
+            <span style="color: #4b5563;">Welcome, Customer</span>
             <form @submit.prevent="logout" method="post">
               <button
                 type="submit"
-                class="bg-red-600 hover:bg-red-700 text-white px-4 py-2 rounded-md text-sm font-medium"
+                style="background-color: #dc2626; color: #ffffff; padding-left: 1rem; padding-right: 1rem; padding-top: 0.5rem; padding-bottom: 0.5rem; border-radius: 0.375rem; font-size: 0.875rem; line-height: 1.25rem; font-weight: 500;"
               >
                 Logout
               </button>
@@ -26,63 +26,65 @@
     </nav>
 
     <!-- Main Content -->
-    <div class="max-w-7xl mx-auto py-6 sm:px-6 lg:px-8">
+    <div style="max-width: 80rem; margin-left: auto; margin-right: auto; padding-top: 1.5rem; padding-bottom: 1.5rem; @media (min-width: 640px) { padding-left: 1.5rem; padding-right: 1.5rem; } @media (min-width: 1024px) { padding-left: 2rem; padding-right: 2rem; };">
       <!-- Appointments List -->
-      <div class="bg-white shadow rounded-lg">
-        <div class="px-4 py-5 sm:p-6">
-          <h3 class="text-lg leading-6 font-medium text-gray-900 mb-4">Your Appointments</h3>
-          <div v-if="appointments.length === 0" class="text-center py-12">
-            <svg class="mx-auto h-12 w-12 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <div style="background-color: #ffffff; box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06); border-radius: 0.5rem;">
+        <div style="padding-left: 1rem; padding-right: 1rem; padding-top: 1.25rem; padding-bottom: 1.25rem; @media (min-width: 640px) { padding-left: 1.5rem; padding-right: 1.5rem; };">
+          <h3 style="font-size: 1.125rem; line-height: 1.75rem; font-weight: 500; color: #1f2937; margin-bottom: 1rem;">Your Appointments</h3>
+          <div v-if="appointments.length === 0" style="text-align: center; padding-top: 3rem; padding-bottom: 3rem;">
+            <svg style="margin-left: auto; margin-right: auto; height: 3rem; width: 3rem; color: #9ca3af;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
             </svg>
-            <h3 class="mt-2 text-sm font-medium text-gray-900">No appointments yet</h3>
-            <p class="mt-1 text-sm text-gray-500">Get started by booking your first appointment.</p>
-            <div class="mt-6">
-              <button class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-md text-sm font-medium">
+            <h3 style="margin-top: 0.5rem; font-size: 0.875rem; line-height: 1.25rem; font-weight: 500; color: #1f2937;">No appointments yet</h3>
+            <p style="margin-top: 0.25rem; font-size: 0.875rem; line-height: 1.25rem; color: #6b7280;">Get started by booking your first appointment.</p>
+            <div style="margin-top: 1.5rem;">
+              <button style="background-color: #2563eb; color: #ffffff; padding-left: 1rem; padding-right: 1rem; padding-top: 0.5rem; padding-bottom: 0.5rem; border-radius: 0.375rem; font-size: 0.875rem; line-height: 1.25rem; font-weight: 500;">
                 Book Appointment
               </button>
             </div>
           </div>
-          <div v-else class="space-y-4">
+          <div v-else style="gap: 1rem; display: flex; flex-direction: column;">
             <div v-for="appointment in appointments" :key="appointment.id" 
-                 class="border border-gray-200 rounded-lg p-6 hover:bg-gray-50">
-              <div class="flex items-center justify-between">
-                <div class="flex-1">
-                  <div class="flex items-center space-x-3">
-                    <h4 class="text-lg font-medium text-gray-900">
+                 style="border: 1px solid #e5e7eb; border-radius: 0.5rem; padding: 1.5rem; background-color: #ffffff;">
+              <div style="display: flex; align-items: center; justify-content: space-between;">
+                <div style="flex: 1 1 0%;">
+                  <div style="display: flex; align-items: center; gap: 0.75rem;">
+                    <h4 style="font-size: 1.125rem; line-height: 1.75rem; font-weight: 500; color: #1f2937;">
                       {{ formatDate(appointment.appointment_date) }}
                     </h4>
-                    <span class="inline-flex px-2 py-1 text-xs font-semibold rounded-full"
-                          :class="getStatusClass(appointment.status)">
+                    <span style="display: inline-flex; padding-left: 0.5rem; padding-right: 0.5rem; padding-top: 0.25rem; padding-bottom: 0.25rem; font-size: 0.75rem; line-height: 1rem; font-weight: 600; border-radius: 9999px;"
+                          :style="getStatusClass(appointment.status)">
                       {{ appointment.status }}
                     </span>
                   </div>
-                  <p class="text-sm text-gray-600 mt-1">
+                  <p style="font-size: 0.875rem; line-height: 1.25rem; color: #4b5563; margin-top: 0.25rem;">
                     {{ formatTime(appointment.start_time) }} - {{ formatTime(appointment.end_time) }}
                   </p>
-                  <p v-if="appointment.staff" class="text-sm text-gray-600 mt-1">
+                  <p v-if="appointment.staff" style="font-size: 0.875rem; line-height: 1.25rem; color: #4b5563; margin-top: 0.25rem;">
                     Staff: {{ appointment.staff.name }}
                   </p>
-                  <p v-else class="text-sm text-gray-500 mt-1">
+                  <p v-else style="font-size: 0.875rem; line-height: 1.25rem; color: #6b7280; margin-top: 0.25rem;">
                     Staff: Unassigned
                   </p>
                 </div>
-                <div class="flex items-center space-x-2">
+                <div style="display: flex; align-items: center; gap: 0.5rem;">
                   <button v-if="appointment.status === 'pending'" 
-                          class="text-yellow-600 hover:text-yellow-900 text-sm font-medium">
+                          style="color: #ca8a04; font-size: 0.875rem; line-height: 1.25rem; font-weight: 500; text-decoration: none;"
+                  >
                     Cancel
                   </button>
                   <button v-if="appointment.status === 'confirmed'" 
-                          class="text-red-600 hover:text-red-900 text-sm font-medium">
+                          style="color: #dc2626; font-size: 0.875rem; line-height: 1.25rem; font-weight: 500; text-decoration: none;"
+                  >
                     Cancel
                   </button>
-                  <button class="text-blue-600 hover:text-blue-900 text-sm font-medium">
+                  <button style="color: #2563eb; font-size: 0.875rem; line-height: 1.25rem; font-weight: 500; text-decoration: none;">
                     Reschedule
                   </button>
                 </div>
               </div>
-              <div v-if="appointment.notes" class="mt-3">
-                <p class="text-sm text-gray-600 bg-gray-50 p-3 rounded-md">
+              <div v-if="appointment.notes" style="margin-top: 0.75rem;">
+                <p style="font-size: 0.875rem; line-height: 1.25rem; color: #4b5563; background-color: #f9fafb; padding: 0.75rem; border-radius: 0.375rem;">
                   <strong>Notes:</strong> {{ appointment.notes }}
                 </p>
               </div>
@@ -123,11 +125,11 @@ const formatTime = (time) => {
 
 const getStatusClass = (status) => {
   const classes = {
-    pending: 'bg-yellow-100 text-yellow-800',
-    confirmed: 'bg-green-100 text-green-800',
-    cancelled: 'bg-red-100 text-red-800',
-    completed: 'bg-blue-100 text-blue-800',
+    pending: 'background-color: #fef3c7; color: #b45309;',
+    confirmed: 'background-color: #dcfce7; color: #166534;',
+    cancelled: 'background-color: #fee2e2; color: #991b1b;',
+    completed: 'background-color: #dbeafe; color: #1e40af;',
   }
-  return classes[status] || 'bg-gray-100 text-gray-800'
+  return classes[status] || 'background-color: #e5e7eb; color: #4b5563;'
 }
 </script>

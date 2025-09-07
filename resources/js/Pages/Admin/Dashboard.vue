@@ -1,18 +1,18 @@
 <template>
-  <div class="min-h-screen bg-gray-50">
+  <div style="min-height: 100vh; background-color: #f9fafb;">
     <!-- Navigation -->
-    <nav class="bg-white shadow-sm">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex justify-between h-16">
-          <div class="flex items-center">
-            <h1 class="text-2xl font-bold text-gray-900">Admin Dashboard</h1>
+    <nav style="background-color: #ffffff; box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);">
+      <div style="max-width: 80rem; margin-left: auto; margin-right: auto; padding-left: 1rem; padding-right: 1rem; @media (min-width: 640px) { padding-left: 1.5rem; padding-right: 1.5rem; } @media (min-width: 1024px) { padding-left: 2rem; padding-right: 2rem; };">
+        <div style="display: flex; justify-content: space-between; height: 4rem;">
+          <div style="display: flex; align-items: center;">
+            <h1 style="font-size: 1.5rem; line-height: 2rem; font-weight: 700; color: #1f2937;">Admin Dashboard</h1>
           </div>
-          <div class="flex items-center space-x-4">
-            <span class="text-gray-700">Welcome, Admin</span>
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <span style="color: #4b5563;">Welcome, Admin</span>
             <form @submit.prevent="logout" method="post">
               <button
                 type="submit"
-                class="bg-red-600 hover:bg-red-700 text-white px-4 py-2 rounded-md text-sm font-medium"
+                style="background-color: #dc2626; color: #ffffff; padding-left: 1rem; padding-right: 1rem; padding-top: 0.5rem; padding-bottom: 0.5rem; border-radius: 0.375rem; font-size: 0.875rem; line-height: 1.25rem; font-weight: 500;"
               >
                 Logout
               </button>
@@ -23,123 +23,123 @@
     </nav>
 
     <!-- Main Content -->
-    <div class="max-w-7xl mx-auto py-6 sm:px-6 lg:px-8">
+    <div style="max-width: 80rem; margin-left: auto; margin-right: auto; padding-top: 1.5rem; padding-bottom: 1.5rem; @media (min-width: 640px) { padding-left: 1.5rem; padding-right: 1.5rem; } @media (min-width: 1024px) { padding-left: 2rem; padding-right: 2rem; };">
       <!-- Stats Grid -->
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
-        <div class="bg-white overflow-hidden shadow rounded-lg">
-          <div class="p-5">
-            <div class="flex items-center">
-              <div class="flex-shrink-0">
-                <div class="w-8 h-8 bg-blue-500 rounded-md flex items-center justify-center">
-                  <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <div style="display: grid; grid-template-columns: repeat(1, minmax(0, 1fr)); @media (min-width: 768px) { grid-template-columns: repeat(2, minmax(0, 1fr)); }; @media (min-width: 1024px) { grid-template-columns: repeat(3, minmax(0, 1fr)); }; gap: 1.5rem; margin-bottom: 2rem;">
+        <div style="background-color: #ffffff; overflow: hidden; box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06); border-radius: 0.5rem;">
+          <div style="padding: 1.25rem;">
+            <div style="display: flex; align-items: center;">
+              <div style="flex-shrink: 0;">
+                <div style="width: 2rem; height: 2rem; background-color: #3b82f6; border-radius: 0.375rem; display: flex; align-items: center; justify-content: center;">
+                  <svg style="width: 1.25rem; height: 1.25rem; color: #ffffff;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
                   </svg>
                 </div>
               </div>
-              <div class="ml-5 w-0 flex-1">
+              <div style="margin-left: 1.25rem; width: 0; flex: 1 1 0%;">
                 <dl>
-                  <dt class="text-sm font-medium text-gray-500 truncate">Total Appointments</dt>
-                  <dd class="text-lg font-medium text-gray-900">{{ stats.total_appointments }}</dd>
+                  <dt style="font-size: 0.875rem; line-height: 1.25rem; font-weight: 500; color: #6b7280; white-space: nowrap;">Total Appointments</dt>
+                  <dd style="font-size: 1.125rem; line-height: 1.75rem; font-weight: 500; color: #1f2937;">{{ stats.total_appointments }}</dd>
                 </dl>
               </div>
             </div>
           </div>
         </div>
 
-        <div class="bg-white overflow-hidden shadow rounded-lg">
-          <div class="p-5">
-            <div class="flex items-center">
-              <div class="flex-shrink-0">
-                <div class="w-8 h-8 bg-yellow-500 rounded-md flex items-center justify-center">
-                  <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <div style="background-color: #ffffff; overflow: hidden; box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06); border-radius: 0.5rem;">
+          <div style="padding: 1.25rem;">
+            <div style="display: flex; align-items: center;">
+              <div style="flex-shrink: 0;">
+                <div style="width: 2rem; height: 2rem; background-color: #f59e0b; border-radius: 0.375rem; display: flex; align-items: center; justify-content: center;">
+                  <svg style="width: 1.25rem; height: 1.25rem; color: #ffffff;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
                   </svg>
                 </div>
               </div>
-              <div class="ml-5 w-0 flex-1">
+              <div style="margin-left: 1.25rem; width: 0; flex: 1 1 0%;">
                 <dl>
-                  <dt class="text-sm font-medium text-gray-500 truncate">Pending Appointments</dt>
-                  <dd class="text-lg font-medium text-gray-900">{{ stats.pending_appointments }}</dd>
+                  <dt style="font-size: 0.875rem; line-height: 1.25rem; font-weight: 500; color: #6b7280; white-space: nowrap;">Pending Appointments</dt>
+                  <dd style="font-size: 1.125rem; line-height: 1.75rem; font-weight: 500; color: #1f2937;">{{ stats.pending_appointments }}</dd>
                 </dl>
               </div>
             </div>
           </div>
         </div>
 
-        <div class="bg-white overflow-hidden shadow rounded-lg">
-          <div class="p-5">
-            <div class="flex items-center">
-              <div class="flex-shrink-0">
-                <div class="w-8 h-8 bg-green-500 rounded-md flex items-center justify-center">
-                  <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <div style="background-color: #ffffff; overflow: hidden; box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06); border-radius: 0.5rem;">
+          <div style="padding: 1.25rem;">
+            <div style="display: flex; align-items: center;">
+              <div style="flex-shrink: 0;">
+                <div style="width: 2rem; height: 2rem; background-color: #22c55e; border-radius: 0.375rem; display: flex; align-items: center; justify-content: center;">
+                  <svg style="width: 1.25rem; height: 1.25rem; color: #ffffff;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
                   </svg>
                 </div>
               </div>
-              <div class="ml-5 w-0 flex-1">
+              <div style="margin-left: 1.25rem; width: 0; flex: 1 1 0%;">
                 <dl>
-                  <dt class="text-sm font-medium text-gray-500 truncate">Confirmed Appointments</dt>
-                  <dd class="text-lg font-medium text-gray-900">{{ stats.confirmed_appointments }}</dd>
+                  <dt style="font-size: 0.875rem; line-height: 1.25rem; font-weight: 500; color: #6b7280; white-space: nowrap;">Confirmed Appointments</dt>
+                  <dd style="font-size: 1.125rem; line-height: 1.75rem; font-weight: 500; color: #1f2937;">{{ stats.confirmed_appointments }}</dd>
                 </dl>
               </div>
             </div>
           </div>
         </div>
 
-        <div class="bg-white overflow-hidden shadow rounded-lg">
-          <div class="p-5">
-            <div class="flex items-center">
-              <div class="flex-shrink-0">
-                <div class="w-8 h-8 bg-red-500 rounded-md flex items-center justify-center">
-                  <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <div style="background-color: #ffffff; overflow: hidden; box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06); border-radius: 0.5rem;">
+          <div style="padding: 1.25rem;">
+            <div style="display: flex; align-items: center;">
+              <div style="flex-shrink: 0;">
+                <div style="width: 2rem; height: 2rem; background-color: #ef4444; border-radius: 0.375rem; display: flex; align-items: center; justify-content: center;">
+                  <svg style="width: 1.25rem; height: 1.25rem; color: #ffffff;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
                   </svg>
                 </div>
               </div>
-              <div class="ml-5 w-0 flex-1">
+              <div style="margin-left: 1.25rem; width: 0; flex: 1 1 0%;">
                 <dl>
-                  <dt class="text-sm font-medium text-gray-500 truncate">Cancelled Appointments</dt>
-                  <dd class="text-lg font-medium text-gray-900">{{ stats.cancelled_appointments }}</dd>
+                  <dt style="font-size: 0.875rem; line-height: 1.25rem; font-weight: 500; color: #6b7280; white-space: nowrap;">Cancelled Appointments</dt>
+                  <dd style="font-size: 1.125rem; line-height: 1.75rem; font-weight: 500; color: #1f2937;">{{ stats.cancelled_appointments }}</dd>
                 </dl>
               </div>
             </div>
           </div>
         </div>
 
-        <div class="bg-white overflow-hidden shadow rounded-lg">
-          <div class="p-5">
-            <div class="flex items-center">
-              <div class="flex-shrink-0">
-                <div class="w-8 h-8 bg-purple-500 rounded-md flex items-center justify-center">
-                  <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <div style="background-color: #ffffff; overflow: hidden; box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06); border-radius: 0.5rem;">
+          <div style="padding: 1.25rem;">
+            <div style="display: flex; align-items: center;">
+              <div style="flex-shrink: 0;">
+                <div style="width: 2rem; height: 2rem; background-color: #a855f7; border-radius: 0.375rem; display: flex; align-items: center; justify-content: center;">
+                  <svg style="width: 1.25rem; height: 1.25rem; color: #ffffff;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
                   </svg>
                 </div>
               </div>
-              <div class="ml-5 w-0 flex-1">
+              <div style="margin-left: 1.25rem; width: 0; flex: 1 1 0%;">
                 <dl>
-                  <dt class="text-sm font-medium text-gray-500 truncate">Total Customers</dt>
-                  <dd class="text-lg font-medium text-gray-900">{{ stats.total_customers }}</dd>
+                  <dt style="font-size: 0.875rem; line-height: 1.25rem; font-weight: 500; color: #6b7280; white-space: nowrap;">Total Customers</dt>
+                  <dd style="font-size: 1.125rem; line-height: 1.75rem; font-weight: 500; color: #1f2937;">{{ stats.total_customers }}</dd>
                 </dl>
               </div>
             </div>
           </div>
         </div>
 
-        <div class="bg-white overflow-hidden shadow rounded-lg">
-          <div class="p-5">
-            <div class="flex items-center">
-              <div class="flex-shrink-0">
-                <div class="w-8 h-8 bg-indigo-500 rounded-md flex items-center justify-center">
-                  <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <div style="background-color: #ffffff; overflow: hidden; box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06); border-radius: 0.5rem;">
+          <div style="padding: 1.25rem;">
+            <div style="display: flex; align-items: center;">
+              <div style="flex-shrink: 0;">
+                <div style="width: 2rem; height: 2rem; background-color: #6366f1; border-radius: 0.375rem; display: flex; align-items: center; justify-content: center;">
+                  <svg style="width: 1.25rem; height: 1.25rem; color: #ffffff;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2-2v2m8 0V6a2 2 0 012 2v6a2 2 0 01-2 2H6a2 2 0 01-2-2V8a2 2 0 012-2V6" />
                   </svg>
                 </div>
               </div>
-              <div class="ml-5 w-0 flex-1">
+              <div style="margin-left: 1.25rem; width: 0; flex: 1 1 0%;">
                 <dl>
-                  <dt class="text-sm font-medium text-gray-500 truncate">Total Staff</dt>
-                  <dd class="text-lg font-medium text-gray-900">{{ stats.total_staff }}</dd>
+                  <dt style="font-size: 0.875rem; line-height: 1.25rem; font-weight: 500; color: #6b7280; white-space: nowrap;">Total Staff</dt>
+                  <dd style="font-size: 1.125rem; line-height: 1.75rem; font-weight: 500; color: #1f2937;">{{ stats.total_staff }}</dd>
                 </dl>
               </div>
             </div>
@@ -148,35 +148,35 @@
       </div>
 
       <!-- Recent Appointments -->
-      <div class="bg-white shadow rounded-lg">
-        <div class="px-4 py-5 sm:p-6">
-          <h3 class="text-lg leading-6 font-medium text-gray-900 mb-4">Recent Appointments</h3>
-          <div class="overflow-hidden">
-            <table class="min-w-full divide-y divide-gray-200">
-              <thead class="bg-gray-50">
+      <div style="background-color: #ffffff; box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06); border-radius: 0.5rem;">
+        <div style="padding-left: 1rem; padding-right: 1rem; padding-top: 1.25rem; padding-bottom: 1.25rem; @media (min-width: 640px) { padding-left: 1.5rem; padding-right: 1.5rem; };">
+          <h3 style="font-size: 1.125rem; line-height: 1.75rem; font-weight: 500; color: #1f2937; margin-bottom: 1rem;">Recent Appointments</h3>
+          <div style="overflow-x: auto;">
+            <table style="min-width: 100%; divide-y: 1px solid #e5e7eb;">
+              <thead style="background-color: #f9fafb;">
                 <tr>
-                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Customer</th>
-                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Date & Time</th>
-                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Staff</th>
-                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Status</th>
+                  <th style="padding-left: 1.5rem; padding-right: 1.5rem; padding-top: 0.75rem; padding-bottom: 0.75rem; text-align: left; font-size: 0.75rem; line-height: 1rem; font-weight: 500; color: #6b7280; text-transform: uppercase; letter-spacing: 0.05em;">Customer</th>
+                  <th style="padding-left: 1.5rem; padding-right: 1.5rem; padding-top: 0.75rem; padding-bottom: 0.75rem; text-align: left; font-size: 0.75rem; line-height: 1rem; font-weight: 500; color: #6b7280; text-transform: uppercase; letter-spacing: 0.05em;">Date & Time</th>
+                  <th style="padding-left: 1.5rem; padding-right: 1.5rem; padding-top: 0.75rem; padding-bottom: 0.75rem; text-align: left; font-size: 0.75rem; line-height: 1rem; font-weight: 500; color: #6b7280; text-transform: uppercase; letter-spacing: 0.05em;">Staff</th>
+                  <th style="padding-left: 1.5rem; padding-right: 1.5rem; padding-top: 0.75rem; padding-bottom: 0.75rem; text-align: left; font-size: 0.75rem; line-height: 1rem; font-weight: 500; color: #6b7280; text-transform: uppercase; letter-spacing: 0.05em;">Status</th>
                 </tr>
               </thead>
-              <tbody class="bg-white divide-y divide-gray-200">
+              <tbody style="background-color: #ffffff; divide-y: 1px solid #e5e7eb;">
                 <tr v-for="appointment in recent_appointments" :key="appointment.id">
-                  <td class="px-6 py-4 whitespace-nowrap">
-                    <div class="text-sm font-medium text-gray-900">{{ appointment.customer_name }}</div>
-                    <div class="text-sm text-gray-500">{{ appointment.customer_email }}</div>
+                  <td style="padding-left: 1.5rem; padding-right: 1.5rem; padding-top: 1rem; padding-bottom: 1rem; white-space: nowrap;">
+                    <div style="font-size: 0.875rem; line-height: 1.25rem; font-weight: 500; color: #1f2937;">{{ appointment.customer_name }}</div>
+                    <div style="font-size: 0.875rem; line-height: 1.25rem; color: #6b7280;">{{ appointment.customer_email }}</div>
                   </td>
-                  <td class="px-6 py-4 whitespace-nowrap">
-                    <div class="text-sm text-gray-900">{{ formatDate(appointment.appointment_date) }}</div>
-                    <div class="text-sm text-gray-500">{{ formatTime(appointment.start_time) }} - {{ formatTime(appointment.end_time) }}</div>
+                  <td style="padding-left: 1.5rem; padding-right: 1.5rem; padding-top: 1rem; padding-bottom: 1rem; white-space: nowrap;">
+                    <div style="font-size: 0.875rem; line-height: 1.25rem; color: #1f2937;">{{ formatDate(appointment.appointment_date) }}</div>
+                    <div style="font-size: 0.875rem; line-height: 1.25rem; color: #6b7280;">{{ formatTime(appointment.start_time) }} - {{ formatTime(appointment.end_time) }}</div>
                   </td>
-                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-900">
+                  <td style="padding-left: 1.5rem; padding-right: 1.5rem; padding-top: 1rem; padding-bottom: 1rem; white-space: nowrap; font-size: 0.875rem; line-height: 1.25rem; color: #1f2937;">
                     {{ appointment.staff ? appointment.staff.name : 'Unassigned' }}
                   </td>
-                  <td class="px-6 py-4 whitespace-nowrap">
-                    <span class="inline-flex px-2 py-1 text-xs font-semibold rounded-full"
-                          :class="getStatusClass(appointment.status)">
+                  <td style="padding-left: 1.5rem; padding-right: 1.5rem; padding-top: 1rem; padding-bottom: 1rem; white-space: nowrap;">
+                    <span style="display: inline-flex; padding-left: 0.5rem; padding-right: 0.5rem; padding-top: 0.25rem; padding-bottom: 0.25rem; font-size: 0.75rem; line-height: 1rem; font-weight: 600; border-radius: 9999px;"
+                          :style="getStatusClass(appointment.status)">
                       {{ appointment.status }}
                     </span>
                   </td>
@@ -215,11 +215,11 @@ const formatTime = (time) => {
 
 const getStatusClass = (status) => {
   const classes = {
-    pending: 'bg-yellow-100 text-yellow-800',
-    confirmed: 'bg-green-100 text-green-800',
-    cancelled: 'bg-red-100 text-red-800',
-    completed: 'bg-blue-100 text-blue-800',
+    pending: 'background-color: #fef3c7; color: #b45309;',
+    confirmed: 'background-color: #dcfce7; color: #166534;',
+    cancelled: 'background-color: #fee2e2; color: #991b1b;',
+    completed: 'background-color: #dbeafe; color: #1e40af;',
   }
-  return classes[status] || 'bg-gray-100 text-gray-800'
+  return classes[status] || 'background-color: #e5e7eb; color: #4b5563;'
 }
 </script>

@@ -21,10 +21,6 @@ class User extends Authenticatable
         'name',
         'email',
         'password',
-        'role_id',
-        'phone',
-        'bio',
-        'is_active'
     ];
 
     /**
@@ -45,36 +41,5 @@ class User extends Authenticatable
     protected $casts = [
         'email_verified_at' => 'datetime',
         'password' => 'hashed',
-        'is_active' => 'boolean'
     ];
-
-    public function role()
-    {
-        return $this->belongsTo(Role::class);
-    }
-
-    public function customerAppointments()
-    {
-        return $this->hasMany(Appointment::class, 'customer_id');
-    }
-
-    public function staffAppointments()
-    {
-        return $this->hasMany(Appointment::class, 'staff_id');
-    }
-
-    public function isAdmin()
-    {
-        return $this->role && $this->role->slug === 'admin';
-    }
-
-    public function isStaff()
-    {
-        return $this->role && $this->role->slug === 'staff';
-    }
-
-    public function isCustomer()
-    {
-        return $this->role && $this->role->slug === 'customer';
-    }
 }

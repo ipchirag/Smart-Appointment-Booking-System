@@ -12,26 +12,6 @@ class RoleSeeder extends Seeder
      */
     public function run(): void
     {
-        $roles = [
-            [
-                'name' => 'Administrator',
-                'slug' => 'admin',
-                'description' => 'Full system access and management capabilities'
-            ],
-            [
-                'name' => 'Staff',
-                'slug' => 'staff',
-                'description' => 'Can manage appointments and view schedules'
-            ],
-            [
-                'name' => 'Customer',
-                'slug' => 'customer',
-                'description' => 'Can book and manage their own appointments'
-            ]
-        ];
-
-        foreach ($roles as $role) {
-            \App\Models\Role::create($role);
-        }
+        //
     }
 }
